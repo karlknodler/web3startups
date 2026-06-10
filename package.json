@@ -1,0 +1,15 @@
+{
+  "name": "crowdfund-dapp",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "node": "npx hardhat node",
+    "test": "npx hardhat test",
+    "deploy": "npx hardhat run --network localhost scripts/deploy.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "dotenv": "^16.0.0",
+    "hardhat": "^2.17.0"
+  }
+}
